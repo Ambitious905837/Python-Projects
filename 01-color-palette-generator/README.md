@@ -1,4 +1,4 @@
-# Color palette generator
+# Color Palette Generator
 
 A visual tool to generate color palettes using OpenAI Completion API with Python.
 
