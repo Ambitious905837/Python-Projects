@@ -1,6 +1,6 @@
 # GPT-4 Chatbot
 
-A simple command line chatbot with ChatGPT-4.
+A simple command line chatbot with GPT-4.
 
 <p align="center">
     <img src="screenshot.png">
